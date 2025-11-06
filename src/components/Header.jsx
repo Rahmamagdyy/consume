@@ -4,10 +4,10 @@ const Header = () => {
     return ( 
 <> 
 
-<div class="container">
-    <div class="canvas">
+<div className="container">
+    <div className="canvas">
 
-      <div class="background-texture">
+      <div className="background-texture">
         <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <filter id="crumple">
@@ -19,50 +19,50 @@ const Header = () => {
         </svg>
       </div>
 
-      <div class="logo">
+      <div className="logo">
         &amp;
       </div>
 
-      <div class="contact-wrapper">
-        <div class="contact-inner">
-          <div class="contact-button">
+      <div className="contact-wrapper">
+        <div className="contact-inner">
+          <div className="contact-button">
             CONTACT
           </div>
-          <div class="arrow-pointer">
-            <svg viewBox="0 0 100 100" class="arrow-svg">
+          <div className="arrow-pointer">
+            <svg viewBox="0 0 100 100" className="arrow-svg">
               <path d="M 50 10 Q 60 20 50 30 Q 40 40 50 50 L 50 70 M 45 65 L 50 70 L 55 65" 
                     stroke="black" stroke-width="3" fill="none" stroke-linecap="round"/>
               <circle cx="50" cy="85" r="8" fill="black"/>
             </svg>
           </div>
         </div>
-        <div class="contact-text">
-          <div class="contact-subtext">For a good time, email:</div>
-          <div class="contact-email">info@consumeandcreate.co</div>
+        <div className="contact-text">
+          <div className="contact-subtext">For a good time, email:</div>
+          <div className="contact-email">info@consumeandcreate.co</div>
         </div>
       </div>
 
-      <div class="main-text-container">
-        <div class="main-text-center">
-          <h1 class="main-heading">
-            <div class="measure-word">
+      <div className="main-text-container">
+        <div className="main-text-center">
+          <h1 className="main-heading">
+            <div className="measure-word">
               MEASURE
-              <svg class="lightning-bolt" viewBox="0 0 100 100">
+              <svg className="lightning-bolt" viewBox="0 0 100 100">
                 <path d="M 50 10 L 30 50 L 50 50 L 40 90 L 70 40 L 50 40 Z" 
                       fill="white" stroke="black" stroke-width="2"/>
               </svg>
             </div>
           </h1>
-          <h1 class="main-heading heading-spacing">
+          <h1 className="main-heading heading-spacing">
             TWICE,
           </h1>
-          <h1 class="main-heading heading-spacing">
+          <h1 className="main-heading heading-spacing">
             CUT ONCE
           </h1>
         </div>
       </div>
 
-      <div class="circle-character" id="circleChar">
+      <div className="circle-character" id="circleChar">
         <svg width="120" height="140" viewBox="0 0 120 140">
 
           <circle cx="60" cy="50" r="40" fill="white" stroke="black" stroke-width="3"/>
@@ -103,7 +103,7 @@ const Header = () => {
       </div>
 
       
-      <div class="dino-character" id="dinoChar">
+      <div className="dino-character" id="dinoChar">
         <svg width="160" height="180" viewBox="0 0 160 180">
           
           <ellipse cx="80" cy="90" rx="45" ry="50" fill="white" stroke="black" stroke-width="3"/>
